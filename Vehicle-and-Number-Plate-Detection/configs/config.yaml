@@ -1,0 +1,23 @@
+app:
+  confidence_threshold: 0.25
+  iou_threshold: 0.45
+  max_det: 300
+  device: auto
+  ocr: easyocr  # easyocr or tesseract
+  tesseract_path: C:\\Program Files\\Tesseract-OCR\\tesseract.exe
+  classes: ["person", "car", "motorcycle", "bus", "truck", "license-plate"]
+
+train:
+  imgsz: 640
+  epochs: 100
+  batch: 16
+  lr0: 0.01
+  weight_decay: 0.0005
+  model: yolov8n.pt
+  seed: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  logs: runs
+

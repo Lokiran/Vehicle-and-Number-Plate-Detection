@@ -1,0 +1,12 @@
+path: C:\Users\chadi\OneDrive\Desktop\Vehicle-and-Number-Plate-Detection.git\Vehicle-and-Number-Plate-Detection\data\processed
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names:
+- person
+- car
+- motorcycle
+- bus
+- truck
+- license-plate
